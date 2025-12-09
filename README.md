@@ -1,53 +1,55 @@
-# Titanic Survival Analysis Project (R & Plumber API)
+# Titanic Hayatta Kalma Analizi Projesi (R & Plumber API)
 
-**Student Information:**
-*   **Name:** Yahya Özden
-*   **Student ID:** 231118008
-*   **Department:** Software Engineering (Yazılım Mühendisliği)
-*   **Instructors:** Nurettin Şenyer & Ömer Durmuş
+**Öğrenci Bilgileri:**
+*   **Ad Soyad:** Yahya Özden
+*   **Öğrenci No:** 231118008
+*   **Bölüm:** Yazılım Mühendisliği
+*   **Ders Sorumluları:** Nurettin Şenyer & Ömer Durmuş
+
+🔗 **LinkedIn Paylaşımı:** [Gönderiyi Görüntüle](https://www.linkedin.com/posts/yahya-%C3%B6zden-806319359_r-ile-titanic-veri-analizi-ve-g%C3%B6rselle%C5%9Ftirme-activity-7404227490140921856-ff5z?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFk2xkYBSxTGin65zUoHF_zVU0Ju-Bb0ees)
 
 ---
 
 ## 🎥 Video Demo
-**Watch the project in action:** [https://youtu.be/V1D3Jio4L5g](https://youtu.be/V1D3Jio4L5g)
+**Projeyi çalışırken izleyin:** [https://youtu.be/V1D3Jio4L5g](https://youtu.be/V1D3Jio4L5g)
 
 ---
 
-## 📊 Visual Output
-The following heatmap is generated dynamically by the R API. It clearly shows the correlation between Ticket Class and Survival Rate.
+## 📊 Görsel Çıktı
+Aşağıdaki ısı haritası (heatmap) R API tarafından dinamik olarak oluşturulmuştur. Bilet Sınıfı ile Hayatta Kalma Oranı arasındaki ilişkiyi net bir şekilde göstermektedir.
 
 ![Titanic Survival Heatmap](heatmap.png)
 
-*(Note: 1st Class passengers had a 63% survival rate, while 3rd Class passengers had only a 24% survival rate.)*
+*(Not: 1. Sınıf yolcuların hayatta kalma oranı %63 iken, 3. Sınıf yolcuların hayatta kalma oranı sadece %24'tür.)*
 
 ---
 
-## 📝 Project Overview
-This project is a prototype for an automated data analysis tool built with **R**. It fulfills the assignment requirements to design a system that takes a dataset and generates professional visualizations to answer specific research questions.
+## 📝 Proje Özeti
+Bu proje, **R** ile geliştirilmiş otomatik bir veri analiz aracı prototipidir. Bir veri setini alıp, belirli araştırma sorularını yanıtlamak için profesyonel görselleştirmeler üreten bir sistem tasarlama ödev gereksinimlerini karşılamaktadır.
 
-**Research Question:** "Is there a significant difference in survival rates based on Ticket Class on the Titanic?"
+**Araştırma Sorusu:** "Titanic'te Bilet Sınıfına (Ticket Class) dayalı olarak hayatta kalma oranlarında anlamlı bir fark var mı?"
 
-## 🛠 Tech Stack
-*   **Language:** R
-*   **API Framework:** Plumber (to serve the results as a web endpoint)
-*   **Data Manipulation:** dplyr (for cleaning and calculating percentages)
-*   **Visualization:** ggplot2 (for generating the Heatmap)
+## 🛠 Kullanılan Teknolojiler
+*   **Dil:** R
+*   **API Çatısı:** Plumber (Sonuçları bir web uç noktası olarak sunmak için)
+*   **Veri Manipülasyonu:** dplyr (Veri temizleme ve yüzdeleri hesaplamak için)
+*   **Görselleştirme:** ggplot2 (Isı haritasını oluşturmak için)
 
-## 📂 Project Structure
-*   `titanic_api.R`: The core logic. It downloads the raw Titanic data, cleans it, calculates survival percentages by class, and generates a heatmap.
-*   `run_api.R`: A helper script that manages package installation and starts the API server.
-*   `run_project.bat`: A Windows batch script to automatically find R and launch the project.
+## 📂 Proje Yapısı
+*   `titanic_api.R`: Temel mantık. Ham Titanic verisini indirir, temizler, sınıfa göre hayatta kalma yüzdelerini hesaplar ve bir ısı haritası oluşturur.
+*   `run_api.R`: Paket kurulumunu yöneten ve API sunucusunu başlatan yardımcı betik.
+*   `run_project.bat`: R kurulumunu otomatik olarak bulan ve projeyi başlatan Windows toplu işlem dosyası.
 
-## 🚀 How to Run
-1.  **Prerequisite:** Ensure [R for Windows](https://cran.r-project.org/bin/windows/base/) is installed.
-2.  **Launch:** Double-click `run_project.bat` or run it in the terminal:
+## 🚀 Nasıl Çalıştırılır
+1.  **Ön Koşul:** [R for Windows](https://cran.r-project.org/bin/windows/base/) uygulamasının yüklü olduğundan emin olun.
+2.  **Başlatma:** `run_project.bat` dosyasına çift tıklayın veya terminalde çalıştırın:
     ```powershell
     .\run_project.bat
     ```
-3.  **View Results:** Open your browser to:
+3.  **Sonuçları Görüntüleme:** Tarayıcınızı şu adrese açın:
     *   [http://127.0.0.1:8000/plot_survival_heatmap](http://127.0.0.1:8000/plot_survival_heatmap)
 
-## 📈 Analysis Results
-The generated heatmap demonstrates a clear correlation between socio-economic status and survival:
-*   **1st Class Passengers:** Had a significantly higher survival rate (~63%).
-*   **3rd Class Passengers:** Had a significantly higher fatality rate (~76%).
+## 📈 Analiz Sonuçları
+Oluşturulan ısı haritası, sosyo-ekonomik statü ile hayatta kalma arasında net bir ilişki olduğunu göstermektedir:
+*   **1. Sınıf Yolcular:** Belirgin şekilde daha yüksek bir hayatta kalma oranına sahipti (~%63).
+*   **3. Sınıf Yolcular:** Belirgin şekilde daha yüksek bir ölüm oranına sahipti (~%76).
